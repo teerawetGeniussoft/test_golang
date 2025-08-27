@@ -1,0 +1,15 @@
+[
+    {
+        "refId": "A01",
+        "position": "Human Resources"
+    },{
+        "refId": "A02",
+        "position": "Quality Assurance"
+    },{
+        "refId": "A03",
+        "position": "Frontend Developer"
+    },{
+        "refId": "A04",
+        "position": "Backend Developer"
+    }
+]
